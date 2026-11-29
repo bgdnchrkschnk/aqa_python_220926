@@ -1,0 +1,2 @@
+Faker==40.63.0
+xmltodict==1.0.4
