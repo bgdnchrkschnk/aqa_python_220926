@@ -7,6 +7,8 @@ from random import randint, choice
 from helpers.helpers import assert_logged
 from lessons.lesson_14.bank_account import BankAccount
 
+import bank_account as bmodule
+
 fake = Faker()
 
 
