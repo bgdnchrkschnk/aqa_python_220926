@@ -7,7 +7,7 @@ psql postgres
 Довідка по SQL-командам (наприклад \h SELECT)
 \l
 Список баз даних
-\c db_name
+\c db_namepublic
 Підключитись до бази db_name
 \dt
 Показати всі таблиці в поточній базі
