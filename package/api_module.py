@@ -1,5 +1,5 @@
-from helpers.helpers import assert_logged
-from lessons.lesson_13.custom_logger import custom_logger
+from core.helpers.helpers import assert_logged
+from core.lessons.lesson_13.custom_logger import custom_logger
 
 REGISTERED_USERS = []
 

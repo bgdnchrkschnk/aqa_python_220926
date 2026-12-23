@@ -2,7 +2,7 @@ import datetime
 from decimal import Decimal
 from typing import Optional, Self
 
-from lessons.lesson_14.bank_account_exceptions import InsufficientFundsError, CurrencyMismatchError, \
+from core.lessons.lesson_14.bank_account_exceptions import InsufficientFundsError, CurrencyMismatchError, \
     IsActiveAccountError, InActiveAccountError, BaseBankAccountError
 # logger
 
